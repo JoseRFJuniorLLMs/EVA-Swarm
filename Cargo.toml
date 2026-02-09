@@ -9,7 +9,7 @@ members = [
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-authors = ["Jose R F Junior <joserf.junior@example.com>"]
+authors = ["Jose R F Junior <web2ajax@gmail.com>"]
 license = "MIT"
 repository = "https://github.com/JoseRFJuniorLLMs/EVA-Swarm"
 
@@ -36,7 +36,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
 # ML inference
-ort = { version = "2.0", features = ["download-binaries"] }
+ort = { version = "1.15", features = ["download-binaries"] }
 
 # Random number generation
 rand = "0.8"
